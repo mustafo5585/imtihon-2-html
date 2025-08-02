@@ -1,0 +1,36 @@
+body{
+    background-color: #2A5D5A;
+}
+
+.ii{
+    border-top: 500px;
+}
+
+
+h1 {
+    text-align: center;
+    background-color: #311313;
+    color: white;
+    width: 400px;
+    margin-left: 550px;
+    padding: 10px;
+}
+
+
+.context {
+    background-color: black;
+    width: 711px;
+    height: 317px;
+    margin-left: 410px;
+    padding: 1px;
+    border: 6px solid red;
+}
+
+
+.context p {
+    background-color: #1FE8B7;
+    width: 600px;
+    padding: 30px;
+    margin-left: 25px;
+
+}
